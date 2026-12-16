@@ -21,11 +21,15 @@ Open your server list on Aternos. The server name is the bold title on the serve
 
 ![server card](images/server-card.png)
 
-In this example the server name is `seleniumcli`.
+## Activate the virtual environment
+
+    source venv/bin/activate
 
 ## Usage
 
-    ./venv/bin/python main.py
+    python main.py
+
+In this example the server name is `seleniumcli`.
 
 Type your username and password when asked. The world is saved in the `downloads/` folder.
 
