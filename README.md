@@ -23,13 +23,9 @@ Open your server list on Aternos. The server name is the bold title on the serve
 
 In this example the server name is `seleniumcli`.
 
-Open `main.py` and put your server name here:
-
-    SERVER_NAME = "seleniumcli"
-
 ## Usage
 
-    python3 main.py
+    ./venv/bin/python main.py
 
 Type your username and password when asked. The world is saved in the `downloads/` folder.
 
