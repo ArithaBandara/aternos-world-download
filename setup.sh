@@ -15,6 +15,7 @@ $SUDO apt-get update
 $SUDO apt-get install -y \
     libgtk-3-0 \
     libdbus-glib-1-2 \
+    libx11-xcb1 \
     wget \
     xz-utils \
     python3 \
